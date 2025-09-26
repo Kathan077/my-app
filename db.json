@@ -1,0 +1,104 @@
+{
+  "movies": [
+    {
+      "name": "Space Warsaa",
+      "price": "111",
+      "id": "m002"
+    },
+    {
+      "name": "Haunted Nights",
+      "price": "400",
+      "category": "",
+      "img": "",
+      "id": "m004"
+    },
+    {
+      "id": "m005",
+      "name": "Comedy Central",
+      "price": "350",
+      "genre": "Comedy",
+      "releaseYear": 2020,
+      "rating": "7.2/10",
+      "description": "Laughs and fun for the whole family.",
+      "duration": "1h 30m",
+      "director": "Nina Patel"
+    },
+    {
+      "id": "m006",
+      "name": "Mystery Manor",
+      "price": "480",
+      "genre": "Mystery",
+      "releaseYear": 2023,
+      "rating": "7.9/10",
+      "description": "Uncover secrets hidden in an old manor.",
+      "duration": "2h 0m",
+      "director": "Olivia King"
+    },
+    {
+      "id": "m007",
+      "name": "Action Heroes",
+      "price": "550",
+      "genre": "Action",
+      "releaseYear": 2024,
+      "rating": "8.0/10",
+      "description": "High-octane action with thrilling stunts.",
+      "duration": "2h 10m",
+      "director": "Mark Spencer"
+    },
+    {
+      "id": "m008",
+      "name": "Underwater World",
+      "price": "500",
+      "genre": "Documentary",
+      "releaseYear": 2022,
+      "rating": "8.4/10",
+      "description": "Explore the depths of the ocean and its creatures.",
+      "duration": "1h 50m",
+      "director": "Clara Hughes"
+    },
+    {
+      "id": "m009",
+      "name": "Fantasy Realm",
+      "price": "600",
+      "genre": "Fantasy",
+      "releaseYear": 2023,
+      "rating": "8.1/10",
+      "description": "A magical journey through enchanted lands.",
+      "duration": "2h 20m",
+      "director": "Ethan Brooks"
+    },
+    {
+      "id": "m010",
+      "name": "Thriller Edge",
+      "price": "520",
+      "genre": "Thriller",
+      "releaseYear": 2024,
+      "rating": "7.7/10",
+      "description": "A suspenseful story with unexpected twists.",
+      "duration": "2h 5m",
+      "director": "Sophia Lane"
+    },
+    {
+      "id": "77d6",
+      "name": "kathan",
+      "price": "123",
+      "category": "amma",
+      "img": "anna"
+    },
+    {
+      "id": "b2d0",
+      "name": "mamam",
+      "price": "444",
+      "category": "44",
+      "img": "44",
+      "": "k"
+    },
+    {
+      "id": "6d84",
+      "name": "anan",
+      "price": "123",
+      "category": "00",
+      "img": "11"
+    }
+  ]
+}
